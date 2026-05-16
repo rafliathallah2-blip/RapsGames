@@ -1,0 +1,6 @@
+{
+  "name": "Remix: RapsGames",
+  "description": "A collection of classic arcade games designed to be played offline once loaded. Includes Snake, Memory Match, Tic-Tac-Toe, and a Reaction Timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
